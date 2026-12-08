@@ -1,0 +1,14 @@
+{
+  "name": "Лаборатория памяти",
+  "short_name": "Память",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#56642d",
+  "theme_color": "#5d6d33",
+  "lang": "ru",
+  "description": "Тренажёр памяти: уроки, игры, тест и звёзды за правильные ответы.",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
